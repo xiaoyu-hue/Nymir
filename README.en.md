@@ -146,6 +146,8 @@ cd Nymir && npm install && npm run dev
 
 [AGPL-3.0](./LICENSE)
 
+**Third-party components**: All third-party open-source components used by Nymir **retain their original licenses and copyright notices**, unaffected by this project's own licensing. The complete inventory of components, their license types, and copyright information is available in [THIRD-PARTY-LICENSES.md](./THIRD-PARTY-LICENSES.md) (covering all runtime and development dependencies).
+
 ## ✦ Acknowledgments & Dependencies
 
 Nymir stands on the shoulders of these open-source projects. Without them, a zero-programming-background author could not have built this.
