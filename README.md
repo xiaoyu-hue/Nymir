@@ -164,7 +164,7 @@ cd Nymir && npm install && npm run dev
 | **代码**（`src/`、`index.html`、配置文件、测试等） | [AGPL-3.0](./LICENSE) | 自由使用、修改与分发，需保持开源 |
 | **文档**（`docs/`、README.md、CHANGELOG.md、SECURITY.md 等） | [CC BY-NC-SA 4.0](./LICENSE-DOCS) | 可自由分享与演绎，禁止商用，需署名且相同方式共享 |
 
-> **为什么分开？** 代码采用 AGPL-3.0 确保软件本身保持开源；文档采用 CC BY-NC-SA 4.0 保护原创内容的著作权，防止被商用。这与[时念 ShiNian](https://github.com/xiaoyu-hue/shinian) 的许可证结构一致。
+> **为什么分开？** 代码采用 AGPL-3.0 确保软件本身保持开源；文档采用 CC BY-NC-SA 4.0 保护原创内容的著作权，防止被商用。
 
 **第三方组件**：Nymir 所使用的第三方开源组件均**保留其原有的开源许可证与版权声明**，不因本项目的授权方式而改变。完整的组件清单、许可证类型与版权信息见 [THIRD-PARTY-LICENSES.md](./THIRD-PARTY-LICENSES.md)（涵盖全部运行时与开发依赖）。
 
